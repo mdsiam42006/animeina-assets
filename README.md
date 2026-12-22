@@ -1,0 +1,2 @@
+# animeina-assets
+cc
